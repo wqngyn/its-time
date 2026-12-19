@@ -6,467 +6,505 @@ PRODID:adamgibbons/ics
 METHOD:PUBLISH
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:g21nP5FBE0COfKmEtpjRI
+UID:kxm__X1oKskEvwkzsQOtt
 SUMMARY:UFC Fight Night: TBD vs. TBD
-DTSTAMP:20261219T095119Z
+DTSTAMP:20261219T162933Z
 DTSTART:20270320T200000Z
 DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-20-2027\n\nLast
-	 Updated December 19\, 2026 at 01:51 AM PST
+	 Updated December 19\, 2026 at 08:29 AM PST
 LOCATION:The O2\, London\nUnited Kingdom
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
-UID:cEceQ5ZfkbULChcTX6MsW
-SUMMARY:UFC Fight Night: TBD vs. TBD
-DTSTAMP:20261219T095119Z
-DTSTART:20270328T020000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-27-2027\n\nLast
-	 Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:IG Arena\, Nagoya\nJapan
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:R5PiUl-kApmxpgEnRqQO8
-SUMMARY:UFC Fight Night: TBD vs. TBD
-DTSTAMP:20261219T095119Z
-DTSTART:20270307T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-06-2027\n\nLast
-	 Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Meta APEX\, Las Vegas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:WdEQGWjB7mBa9m8gDrU39
-SUMMARY:UFC Fight Night: TBD vs. TBD
-DTSTAMP:20261219T095119Z
-DTSTART:20270228T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-27-2027\n\nL
-	ast Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Meta APEX\, Las Vegas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:8H4kMHZvGy2ShQCZwXS60
-SUMMARY:Road To UFC: Maheshate vs. Flowers
-DTSTAMP:20261219T095119Z
-DTSTART:20260828T090000Z
-DESCRIPTION:Main:\n➡️  Maheshate vs Flowers @ N/A\n➡️   ✍🏻 Maimaitijiang vs V
-	ines @ N/A\n\nhttps://www.ufc.com/event/road-to-ufc-season-5-semifinals\n\
-	nLast Updated December 19\, 2026 at 01:51 AM PST
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:R0-YipuvsHU0cg_r1pwZe
-SUMMARY:UFC Fight Night: Pyfer vs. Nickal
-DTSTAMP:20261219T095119Z
-DTSTART:20270214T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-13-2027\n\nL
-	ast Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Rocket Arena\, Cleveland\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:bWG-T0_7IeZKpOTRUCDDy
-SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
-DTSTAMP:20261219T095119Z
-DTSTART:20270207T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-06-2027\n\nL
-	ast Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Afterpay Arena\, Sydney Olympic Park\nAustralia
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:GdVEs3w1U7aSXyBRqyoyf
-SUMMARY:UFC Fight Night: Brady vs. Bonfim
-DTSTAMP:20261219T095119Z
-DTSTART:20270124T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-january-23-2027\n\nLa
-	st Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Meta APEX\, Las Vegas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:fqHsDDetEahuBa39vVmdn
-SUMMARY:UFC 336: Van vs. Kape
-DTSTAMP:20261219T095119Z
-DTSTART:20270131T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-336\n\nLast Updated December 19\,
-	 2026 at 01:51 AM PST
-LOCATION:Scotiabank Arena\, Toronto\nCanada
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:ui-h4T5ZON5xFzTEpYLBl
-SUMMARY:UFC 337: Strickland vs. Imavov 2
-DTSTAMP:20261219T095119Z
-DTSTART:20270221T010000Z
-DESCRIPTION:https://www.ufc.com/event/ufc-337\n\nLast Updated December 19\,
-	 2026 at 01:51 AM PST
-LOCATION:Kia Center\, Orlando\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT3H
-END:VEVENT
-BEGIN:VEVENT
-UID:54OilxV5HgBT7mBkPgUlK
-SUMMARY:UFC Fight Night: Moicano vs. Nolan
-DTSTAMP:20261219T095119Z
-DTSTART:20261031T210000Z
-DESCRIPTION:Main:\n➡️  (#12) Moicano (-125) vs (#14) Nolan (+105) 🏆 by T/KO 
-	@ 155\n➡️  Brown (+210) vs Smith (-260) 🏆 by DEC @ 170\n➡️  Osbourne (+100) 
-	vs Durden (-120) 🏆 by DEC @ 125\n➡️  (#6) Santos (-310) vs (#7) Santos (-22
-	5) 🏆 by DEC @ 135\n➡️  Lebosnoyani (-280) 🏆 by TKO vs Hasanov (+230) @ 170\
-	n\nPrelims:\n➡️  Marshall (-205) vs Hope (+170) 🏆 by DEC @ 145\n➡️  Sezinand
-	o (-180) 🏆 by TKO vs Berggren (+150) @ 170\n➡️  Erosa (+130) 🏆 by T/KO vs L
-	ee (-155) @ 145\n➡️  Reese (-400) 🏆 by DEC vs Gall (+310) @ 185\n➡️  Klein (
-	+265) vs Kropschot (-330) 🏆 by SUB @ 185\n➡️  Alencar (+225) vs Rodriguez (
-	-275) 🏆 by DEC @ 115\n➡️  Szabová (-750) 🏆 by T/KO vs Lisboa (+525) @ 125\n
-	\nhttps://www.ufc.com/event/ufc-fight-night-october-31-2026\n\nLast Update
-	d December 19\, 2026 at 01:51 AM PST
+UID:Jpz_CcDJGZqhr670M3z1_
+SUMMARY:UFC Fight Night: Rosas Jr. vs. Barcelos
+DTSTAMP:20261219T162933Z
+DTSTART:20260926T210000Z
+DESCRIPTION:Main:\n➡️  (#12) Rosas Jr. (-155COTES+122) 🏆 by T/KO vs (#13) Ba
+	rcelos (undefined) @ N/A\n➡️  (#4) Dumont (+130COTES-165) vs (#5) Perez (un
+	defined) 🏆 null @ N/A\n➡️  Hernandez (-260COTES+195) 🏆 null vs Dumas (undef
+	ined) @ N/A\n➡️  Osmanli (-320COTES+235) vs Akylbek (undefined) 🏆 null @ N/
+	A\n➡️  Amaya (-COTES-) vs Black (undefined) 🏆 by T/KO @ N/A\n\nPrelims:\n➡️ 
+	 Hiestand (+290COTES-400) 🏆 null vs Nakamura (undefined) @ N/A\n➡️  Vieira 
+	(-185COTES+145) 🏆 null vs Bryczek (undefined) @ N/A\n➡️  Bellato (-180COTES
+	+150) vs Edwards (undefined) 🏆 by T/KO @ N/A\n➡️  Brener (+105COTES-125) 🏆 
+	by T/KO vs Harrell (undefined) @ N/A\n➡️  Jackson (-235COTES+180) 🏆 by T/KO
+	 vs Simon (undefined) @ N/A\n➡️  Castaneda (-400COTES+290) vs Alatengheili 
+	(undefined) 🏆 null @ N/A\n➡️  Demopoulos (+625COTES-1100) vs Jauregui (unde
+	fined) 🏆 by T/KO @ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-septem
+	ber-26-2026\n\nLast Updated December 19\, 2026 at 08:29 AM PST
 LOCATION:Meta APEX\, Las Vegas\nUnited States
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DURATION:PT6H
 END:VEVENT
 BEGIN:VEVENT
-UID:WTdRcbzJ20Hf-iMz2cV2G
+UID:o5KnZIGHKURg393R21LFN
 SUMMARY:Noche UFC: Silva vs. Delgado
-DTSTAMP:20261219T095119Z
+DTSTAMP:20261219T162933Z
 DTSTART:20260912T180000Z
-DESCRIPTION:Main:\n➡️  (#6) Silva (-450) 🏆 by SUB vs Miguel Delgado (+320) @
-	 145\n➡️  (#8) Moreno (-105) 🏆 by DEC vs Morales (-120) @ 125\n➡️  McMillen 
-	(-170) 🏆 by DEC vs Rahiki (+135) @ 145\n➡️  (#2) Fiorot (-300) vs (#3) Gras
-	so (+225) 🏆 by DEC @ 125\n➡️  (#5) Cortes Acosta (-200) vs (#6) Blaydes (+1
-	55) 🏆 by DEC @ 265\n➡️  (#8) Martinez (-450) 🏆 by DEC vs Ige (+320) @ 135\n
-	\nPrelims:\n➡️  Elliott (+160) 🏆 by DEC vs Chairez (-210) @ CW\n➡️  Bahamond
-	es (-575) 🏆 by DEC vs Salikhov (+425) @ 170\n➡️  Belgaroui (-900) 🏆 by T/KO
-	 vs Santos (+550) @ 185\n➡️  Klose (+300) vs Gantt (-425) 🏆 by SUB @ 155\n➡️
-	  Garcia (+130) vs Rongzhu (-165) 🏆 by DEC @ 155\n➡️  King III (-220) 🏆 by 
-	T/KO vs Rosas (+170) @ 145\n➡️  (#15) Aldrich (+225) vs Tarin (-300) 🏆 by D
-	EC @ 125\n\nhttps://www.ufc.com/event/ufc-fight-night-september-12-2026\n\
-	nLast Updated December 19\, 2026 at 01:51 AM PST
+DESCRIPTION:Main:\n➡️  (#6) Silva (-450COTES+320) 🏆 null vs Miguel Delgado (
+	undefined) @ N/A\n➡️  (#8) Moreno (-105COTES-120) 🏆 null vs Morales (undefi
+	ned) @ N/A\n➡️  McMillen (-170COTES+135) 🏆 null vs Rahiki (undefined) @ N/A
+	\n➡️  (#2) Fiorot (-300COTES+225) vs (#3) Grasso (undefined) 🏆 null @ N/A\n
+	➡️  (#5) Cortes Acosta (-200COTES+155) vs (#6) Blaydes (undefined) 🏆 null @
+	 N/A\n➡️  (#8) Martinez (-450COTES+320) 🏆 null vs Ige (undefined) @ N/A\n\n
+	Prelims:\n➡️  Elliott (+160COTES-210) 🏆 null vs Chairez (undefined) @ N/A\n
+	➡️  Bahamondes (-575COTES+425) 🏆 null vs Salikhov (undefined) @ N/A\n➡️  Bel
+	garoui (-900COTES+550) 🏆 by T/KO vs Santos (undefined) @ N/A\n➡️  Klose (+3
+	00COTES-425) vs Gantt (undefined) 🏆 null @ N/A\n➡️  Garcia (+130COTES-165) 
+	vs Rongzhu (undefined) 🏆 null @ N/A\n➡️  King III (-220COTES+170) 🏆 by T/KO
+	 vs Rosas (undefined) @ N/A\n➡️  (#15) Aldrich (+225COTES-300) vs Tarin (un
+	defined) 🏆 null @ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-septemb
+	er-12-2026\n\nLast Updated December 19\, 2026 at 08:29 AM PST
 LOCATION:Desert Diamond Arena\, Glendale\nUnited States
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DURATION:PT6H
 END:VEVENT
 BEGIN:VEVENT
-UID:ta7DLsbgfA_osFzHfp1i8
-SUMMARY:UFC Fight Night: Nurmagomedov vs. Song
-DTSTAMP:20261219T095119Z
-DTSTART:20260829T070000Z
-DESCRIPTION:Main:\n➡️  (#3) Nurmagomedov (-600) vs (#6) Yadong (+440) 🏆 by T
-	/KO @ 135\n➡️  (#4) Xiaonan (-150) vs (#14) Gomes (+125) 🏆 by T/KO @ 115\n➡️
-	  Aoriqileng (+350) vs Asakura (-500) 🏆 by T/KO @ 135\n➡️  (#11) Perez (+17
-	5) vs Sumudaerji (-210) 🏆 by DEC @ 125\n➡️  Ce (-180) 🏆 by T/KO vs Rodrigue
-	s Jr. (+150) @ 205\n➡️  Hasan (-800) 🏆 by T/KO vs Rojas (+550) @ 125\n\nPre
-	lims:\n➡️  Batbayar (+225) vs Lima (-275) 🏆 by SUB @ 125\n➡️  Tsuruya (-800)
-	 🏆 by SUB vs Borjas (+550) @ 125\n➡️  Jenkins (+125) vs Woodson (-150) 🏆 by
-	 DEC @ 145\n➡️  Long (-170) vs Nuzzi (+135) 🏆 by T/KO @ 135\n➡️  Lui (-370) 
-	vs Santiago (+270) 🏆 by T/KO @ 135\n➡️  Jingnan (+182) vs Polastri (-240) 🏆
-	 by T/KO @ 115\n➡️  Meng (-145) vs Nelson (+115) 🏆 by DEC @ 170\n\nhttps://
-	www.ufc.com/event/ufc-fight-night-august-29-2026\n\nLast Updated December 
-	19\, 2026 at 01:51 AM PST
-LOCATION:Oriental Sports Center\, Pudong District\nChina
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:VzPG8_XNJShn_hu4wu-Tn
-SUMMARY:UFC Fight Night: Rodriguez vs. Garcia
-DTSTAMP:20261219T095119Z
-DTSTART:20270116T220000Z
-DESCRIPTION:Main:\n➡️  (#8) Rodriguez (-130) vs (#10) Garcia (+110) @ 145\n➡️
-	  (#15) Rodriguez vs Soldić @ 170\n➡️  Njokuani vs Bahamondes @ 170\n➡️  Nea
-	l vs Curtis @ 170\n➡️  Ferreira vs Mederos @ 155\n➡️  Zaynukov vs Guaylupo @
-	 155\n\nPrelims:\n➡️  Asplund vs Saricam @ 265\n➡️  Urbina vs Valentin @ 185
-	\n➡️  Spann vs Sutherland @ 265\n➡️  Coria vs Aljarouj @ 125\n➡️  Nzechukwu v
-	s Ellison @ 265\n➡️  Hughes vs Kowalkiewicz @ 115\n➡️  Garza vs Kazama @ 135
-	\n\nhttps://www.ufc.com/event/ufc-fight-night-january-16-2027\n\nLast Upda
-	ted December 19\, 2026 at 01:51 AM PST
-LOCATION:American Airlines Center\, Dallas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:c9CRJ_lplcWlleO1Lao_O
-SUMMARY:UFC Fight Night: Allen vs. Duncan
-DTSTAMP:20261219T095119Z
-DTSTART:20261010T210000Z
-DESCRIPTION:Main:\n➡️  (#4) Allen (-120) 🏆 by SUB vs (#10) Leroy Duncan (+10
-	0) @ 185\n➡️  Camilo (-200) vs Herbert (+155) 🏆 by DEC @ 155\n➡️  (#8) Godin
-	ez (-245) 🏆 by DEC vs Souza (+200) @ 115\n➡️  Fili (-155) 🏆 by T/KO vs Kama
-	ka III (+122) @ 145\n➡️  Wellmaker (-205) vs Tanzilovi (+170) 🏆 by T/KO @ 1
-	35\n\nPrelims:\n➡️  Walker (-310) 🏆 by T/KO vs Meerschaert (+250) @ 205\n➡️ 
-	 Prado (-150) 🏆 by T/KO vs Bonfim (+125) @ 155\n➡️  Price (+125) 🏆 by T/KO 
-	vs Shahbazyan (-150) @ 170\n➡️  Franco (-390) vs Ribeiro (+310) 🏆 by SUB @ 
-	205\n➡️  Frye Jr. (+280) 🏆 by T/KO vs Harris (-390) @ 265\n➡️  (#15) Pereira
-	 (-135) 🏆 by T/KO vs Zhelezniakova (+105) @ 135\n➡️   ✍🏻 Kareckaitė (+102) 
-	vs Gatto (-130) @ 125\n\nhttps://www.ufc.com/event/ufc-fight-night-october
-	-10-2026\n\nLast Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Meta APEX\, Las Vegas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:nsAU6TVe-eUlxZMvPzCI_
-SUMMARY:UFC Fight Night: Buckley vs. Malott
-DTSTAMP:20261219T095119Z
-DTSTART:20261017T210000Z
-DESCRIPTION:Main:\n➡️  (#10) Buckley (+110) vs (#13) Malott (-130) 🏆 by T/KO
-	 @ 170\n➡️  (#4) Blanchfield (-340) vs (#6) Jasudavicius (+270) 🏆 by DEC @ 
-	125\n➡️  Nelson (+280) vs Perez (-360) 🏆 by T/KO @ 155\n➡️  Barriault (+165)
-	 🏆 by T/KO vs Daukaus (-200) @ 185\n➡️  Jourdain (-160) vs Cuamba (+135) 🏆 
-	by SUB @ 135\n➡️  Nallo (+230) 🏆 by T/KO vs Landwehr @ 155\n\nPrelims:\n➡️  
-	Boser (+170) 🏆 by T/KO vs Diniz (-205) @ 265\n➡️  Leblanc (+500) vs Galanti
-	 (-700) 🏆 by SUB @ 185\n➡️  Mahjoub (+110) vs Faglier (-130) 🏆 by T/KO @ 26
-	5\n➡️  Cerminara (-260) 🏆 by T/KO vs Stiller (+195) @ 125\n➡️  Anheliger (+1
-	45) vs Koslow (-175) 🏆 by SUB @ 135\n➡️  (#15) Croden (-365) vs Chandler (+
-	265) 🏆 by SUB @ 135\n➡️  Chovancek (-130) vs You (+102) 🏆 by SUB @ 135\n\nh
-	ttps://www.ufc.com/event/ufc-fight-night-october-17-2026\n\nLast Updated D
-	ecember 19\, 2026 at 01:51 AM PST
-LOCATION:Rogers Place\, Edmonton\nCanada
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:wMkXIknL6KhBvvytPupBG
-SUMMARY:UFC Fight Night: Adesanya vs. Kopylov
-DTSTAMP:20261219T095119Z
-DTSTART:20261205T150000Z
-DESCRIPTION:Main:\n➡️  (#9) Adesanya (-162) vs (#14) Kopylov (+136) 🏆 by DEC
-	 @ 185\n➡️  (#1) Machado Garry (-140) 🏆 by T/KO vs (#12) Amosov (+120) @ 17
-	0\n➡️  Riley (-125) 🏆 by DEC vs Santos (+100) @ 145\n➡️  Chokheli (+130) 🏆 b
-	y DEC vs Dulatov (-155) @ 170\n➡️  Santos (+255) 🏆 by T/KO vs Abdullaev (-3
-	20) @ 155\n➡️  Tuchalov (-180) 🏆 by DEC vs Cutelaba (+150) @ 205\n\nPrelims
-	:\n➡️  Satybaldiev (-150) 🏆 by T/KO vs Gnizditskiy (+125) @ 205\n➡️  Hussein
-	 (-190) 🏆 by DEC vs Sosa (+160) @ 135\n➡️  Rębecki (-148) vs Brener (+124) 
-	🏆 by T/KO @ 155\n➡️  Rodrigues (-105) vs Duclos (-115) 🏆 by DEC @ 185\n➡️  S
-	ilva (+115) vs Filho (-135) 🏆 by SUB @ 125\n➡️  Andrusca (-135) 🏆 by DEC vs
-	 Osmanli (+115) @ 135\n➡️  Tulio (-200) vs Park (+165) 🏆 by DEC @ 185\n➡️  D
-	aniyalbekov (-290) 🏆 by DEC vs Bryczek (+235) @ 185\n\nhttps://www.ufc.com
-	/event/ufc-fight-night-december-05-2026\n\nLast Updated December 19\, 2026
-	 at 01:51 AM PST
-LOCATION:The Venue\, Riyadh\nSaudi Arabia
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:jYT83ncJhgT6a5bmbpt9F
-SUMMARY:UFC Fight Night: Rosas Jr. vs. Barcelos
-DTSTAMP:20261219T095119Z
-DTSTART:20260926T210000Z
-DESCRIPTION:Main:\n➡️  (#12) Rosas Jr. (-155) 🏆 by T/KO vs (#13) Barcelos (+
-	122) @ 135\n➡️  (#4) Dumont (+130) vs (#5) Perez (-165) 🏆 by DEC @ 135\n➡️  
-	Hernandez (-260) 🏆 by SUB vs Dumas (+195) @ 205\n➡️  Osmanli (-320) vs Akyl
-	bek (+235) 🏆 null @ 135\n➡️  Amaya vs Black 🏆 by T/KO @ 115\n\nPrelims:\n➡️ 
-	 Hiestand (+290) 🏆 by SUB vs Nakamura (-400) @ 135\n➡️  Vieira (-185) 🏆 by 
-	DEC vs Bryczek (+145) @ 185\n➡️  Bellato (-180) vs Edwards (+150) 🏆 by T/KO
-	 @ 205\n➡️  Brener (+105) 🏆 by T/KO vs Harrell (-125) @ 155\n➡️  Jackson (-2
-	35) 🏆 by T/KO vs Simon (+180) @ 135\n➡️  Castaneda (-400) vs Alatengheili (
-	+290) 🏆 by DEC @ 135\n➡️  Demopoulos (+625) vs Jauregui (-1100) 🏆 by T/KO @
-	 115\n\nhttps://www.ufc.com/event/ufc-fight-night-september-26-2026\n\nLas
-	t Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Meta APEX\, Las Vegas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:pgzGTHqmhF3yG278SgPfP
-SUMMARY:Crypto.com UFC 331: Van vs. Pantoja 2
-DTSTAMP:20261219T095119Z
-DTSTART:20260919T213000Z
-DESCRIPTION:Main:\n➡️  (C) Van (-166) 🏆 by DEC vs (#1) Pantoja (+140) @ 125\
-	n➡️  (#2) Tsarukyan (-305) 🏆 by T/KO vs (#7) Ruffy (+245) @ 155\n➡️  (#15) P
-	itbull (+210) 🏆 by T/KO vs Choi (-280) @ 145\n➡️  Steveson (-2000) vs Shara
-	f (+875) 🏆 by T/KO @ 265\n➡️  (#14) Menifield (+210) 🏆 by DEC vs Baraniewsk
-	i (-260) @ 205\n\nPrelims:\n➡️  (#10) Vera (+160) 🏆 by T/KO vs Jourdain (-2
-	10) @ 135\n➡️  Tuivasa (+350) vs Despaigne (-500) 🏆 by DEC @ 265\n➡️  Aswell
-	 Jr. 🏆 by DEC vs Yoo @ 145\n➡️  Gandra (-525) 🏆 by T/KO vs Diaz (+390) @ 18
-	5\n\nEarly Prelims:\n➡️  Shahbazyan 🏆 by DEC vs Ferreira @ 185\n➡️  (#12) O'
-	Neill (-235) 🏆 by SUB vs (#13) Moura (+180) @ 125\n➡️  Chikadze (+320) vs B
-	rito (-425) 🏆 by T/KO @ 145\n\nhttps://www.ufc.com/event/cryptocom-ufc-331
-	\n\nLast Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Crypto.com Arena\, Los Angeles\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H30M
-END:VEVENT
-BEGIN:VEVENT
-UID:OBN0co1mJZB-puSyF4Wd8
-SUMMARY:UFC Fight Night: Prochazka vs. Stirling
-DTSTAMP:20261219T095119Z
-DTSTART:20261121T150000Z
-DESCRIPTION:Main:\n➡️  (#2) Procházka (+180) vs (#5) Stirling (-235) 🏆 by T/
-	KO @ 205\n➡️  (#4) Sterling (+105) vs (#9) Vallejos (-125) 🏆 by DEC @ 145\n
-	➡️  (#14) Hooker (-190) 🏆 by DEC vs Ortega (+160) @ 155\n➡️  (#5) Horiguchi 
-	(-210) 🏆 by DEC vs (#7) Almabayev (+160) @ 125\n➡️  (#12) Cannonier (+280) 
-	vs (#13) Aliskerov (-355) 🏆 by DEC @ 185\n\nPrelims:\n➡️  Topuria (-340) vs
-	 Luna (+250) 🏆 by DEC @ 135\n➡️  Gaziev (-200) vs Teixeira (+155) 🏆 by DEC 
-	@ 265\n➡️  (#9) Albazi (-105) 🏆 by SUB vs Costa (-120) @ 125\n➡️  Matthews (
-	-250) vs Abdullayev (+205) 🏆 by DEC @ 170\n➡️  Motta (+140) vs Mar Fan (-18
-	0) 🏆 by DEC @ 155\n➡️  Nurgozhay (-275) 🏆 by T/KO vs Lorenz (+205) @ 205\n➡️
-	  Yousaf (+122) vs Mitchell (-155) 🏆 by T/KO @ 155\n\nhttps://www.ufc.com/
-	event/ufc-fight-night-november-21-2026\n\nLast Updated December 19\, 2026 
-	at 01:51 AM PST
-LOCATION:ABHA Arena\, Doha\nQatar
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:j5v1ddAv5n5maS7Wd8Eyb
-SUMMARY:UFC Fight Night: Hooker vs. Parnasse
-DTSTAMP:20261219T095119Z
-DTSTART:20260905T160000Z
-DESCRIPTION:Main:\n➡️  (#10) Hooker (+375) vs Parnasse (-500) 🏆 by T/KO @ 15
-	5\n➡️  Ziam (-160) vs Sola (+125) 🏆 by T/KO @ 155\n➡️  (#15) Venom Page (-21
-	0) 🏆 by DEC vs Ruziboev (+175) @ 185\n➡️  Donchenko (-240) 🏆 by DEC vs Sori
-	ano (+182) @ 170\n➡️  Campbell (-390) 🏆 by SUB vs Peek (+310) @ 145\n➡️  Kei
-	ta (-400) 🏆 by T/KO vs Naimov (+290) @ 145\n\nPrelims:\n➡️  Charriere (+155
-	) vs Lima (-185) 🏆 by DEC @ 145\n➡️  Pinto (-365) 🏆 by T/KO vs Spann (+265)
-	 @ 265\n➡️  Sy (-250) vs Bukauskas (+190) 🏆 by T/KO @ 205\n➡️  Wood (-300) v
-	s Andrusca (+225) 🏆 by DEC @ 145\n➡️  Aljarouj (-130) vs Sintes (+102) 🏆 by
-	 DEC @ 125\n➡️  (#13) Cornolle (+100) 🏆 by DEC vs Syguła (-125) @ 135\n➡️  D
-	uclos (-120) 🏆 by T/KO vs Felipe Dias (-105) @ 185\n➡️  Benouaich (-140) 🏆 
-	by SUB vs Montenegro (+110) @ 115\n\nhttps://www.ufc.com/event/ufc-fight-n
-	ight-september-05-2026\n\nLast Updated December 19\, 2026 at 01:51 AM PST
-LOCATION:Accor Arena\, Paris\nFrance
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT6H
-END:VEVENT
-BEGIN:VEVENT
-UID:LwYBjpZQty8ZSwlKcw9ou
-SUMMARY:Polymarket UFC 334: Gane vs. Hokit
-DTSTAMP:20261219T095119Z
-DTSTART:20261114T220000Z
-DESCRIPTION:Main:\n➡️  (C) Gane (-200) 🏆 by DEC vs (#4) Hokit (+165) @ 265\n
-	➡️  (C) Harrison (-175) 🏆 by SUB vs Nunes (+145) @ 135\n➡️  (#5) Borralho (-
-	160) 🏆 by DEC vs Belgaroui (+135) @ 185\n➡️   ✍🏻 (#11) Medić (-155) vs (#15
-	) Holland (+130) @ 170\n➡️  Hasan (-1100) vs Gurule (+700) 🏆 by DEC @ 125\n
-	\nPrelims:\n➡️  Thompson (-150) 🏆 by T/KO vs Radtke (+125) @ 170\n➡️  Dober 
-	(+155) vs Duncan (-185) 🏆 by DEC @ 155\n➡️  Miller (+170) vs McKinney (-205
-	) 🏆 by T/KO @ 155\n➡️  Johnson (-175) vs Almeida (+145) 🏆 by T/KO @ CW\n\nE
-	arly Prelims:\n➡️  Gordon (+310) vs Costa (-400) 🏆 by DEC @ 155\n➡️  (#10) C
-	hiasson (+210) vs (#11) Mesquita (-260) 🏆 by SUB @ 135\n➡️  Alatengheili (+
-	310) vs Diaz (-400) 🏆 by DEC @ 135\n➡️  Elder (-105) 🏆 by DEC vs Sanches (-
-	115) @ 155\n\nhttps://www.ufc.com/event/ufc-334\n\nLast Updated December 1
-	9\, 2026 at 01:51 AM PST
-LOCATION:Madison Square Garden\, New York\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT7H
-END:VEVENT
-BEGIN:VEVENT
-UID:JtAXVmWYVBslsD3xrjQYS
-SUMMARY:UFC 335: Oliveira vs. Lopes
-DTSTAMP:20261219T095119Z
-DTSTART:20261212T220000Z
-DESCRIPTION:Main:\n➡️  (#3) Oliveira (-150) vs Lopes (+125) 🏆 by T/KO @ 155\
-	n➡️  (#3) Pereira (+150) 🏆 by T/KO vs Pavlovich (-180) @ 265\n➡️  (#8) Moren
-	o (-245) 🏆 by DEC vs (#14) Johnson (+195) @ 125\n➡️  Green (-240) vs Gordon
-	 (+195) 🏆 by DEC @ CW\n➡️  Pinas (-1300) 🏆 by T/KO vs Ewert (+800) @ 205\n\
-	nPrelims:\n➡️  Phillips (+220) vs Ewing (-275) 🏆 by DEC @ 135\n➡️   🙅🏻‍♂️ Hooper
-	 (+160) vs Padilla (-190) @ 155\n➡️  Gutierrez (+280) vs Haddon (-360) 🏆 by
-	 SUB @ 135\n➡️  Pasley (-340) vs Tafa (+270) 🏆 by T/KO @ CW\n\nEarly Prelim
-	s:\n➡️  (#9) Cavalcanti (+135) vs (#11) Montague (-160) 🏆 by SUB @ 135\n➡️  
-	Wellmaker (-160) vs Yannis (+135) 🏆 by DEC @ 145\n➡️  (#14) Hill (+210) 🏆 b
-	y DEC vs Dyer (-260) @ 115\n➡️  Conceição (-220) 🏆 by DEC vs Rojas (+180) @
-	 125\n\nhttps://www.ufc.com/event/ufc-335\n\nLast Updated December 19\, 20
-	26 at 01:51 AM PST
-LOCATION:T-Mobile Arena\, Las Vegas\nUnited States
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT7H
-END:VEVENT
-BEGIN:VEVENT
-UID:D3fSlp8uRK9miPoeUeZnT
+UID:B8b5jCvy-mSNS9gAAKY7j
 SUMMARY:UFC 332: Silva vs. Wang
-DTSTAMP:20261219T095119Z
+DTSTAMP:20261219T162933Z
 DTSTART:20261003T200000Z
-DESCRIPTION:Main:\n➡️  (#1) Silva (-192) 🏆 by DEC vs (#8) Cong (+160) @ 125\
-	n➡️  (#9) Figueiredo (+525) vs (#12) Talbott (-750) 🏆 by T/KO @ 135\n➡️  Gre
-	en (+155) vs Ribovics (-200) 🏆 by T/KO @ 155\n➡️  Soldić (-220) 🏆 by DEC vs
-	 Williams (+170) @ 170\n➡️  Gautier (-250) vs Kopylov (+190) 🏆 by T/KO @ 18
-	5\n\nPrelims:\n➡️  Rodriguez (-145) 🏆 by T/KO vs Coria (+115) @ 125\n➡️  Pin
-	as (-550) 🏆 by T/KO vs Pulyaev (+400) @ 185\n➡️  McGhee (-525) 🏆 by T/KO vs
-	 Romero (+390) @ 145\n➡️  Wint (-600) 🏆 by T/KO vs Armand (+450) @ 265\n\nE
-	arly Prelims:\n➡️  Walker (-115) 🏆 by T/KO vs Parkin (-105) @ 265\n➡️  Smith
-	 (-1500) 🏆 by T/KO vs Whitehead (+750) @ 170\n➡️  Dos Anjos (+210) vs Herna
-	ndez (-280) 🏆 by T/KO @ 155\n➡️  Vettori (+115) vs Naurdiev (-135) 🏆 by DEC
-	 @ 185\n➡️  McGee (+180) vs Nolan (-235) 🏆 by T/KO @ 170\n\nhttps://www.ufc
-	.com/event/ufc-332\n\nLast Updated December 19\, 2026 at 01:51 AM PST
+DESCRIPTION:Main:\n➡️  (#1) Silva (-192COTES+160) 🏆 null vs (#8) Cong (undef
+	ined) @ N/A\n➡️  (#9) Figueiredo (+525COTES-750) vs (#12) Talbott (undefine
+	d) 🏆 by T/KO @ N/A\n➡️  Green (+155COTES-200) vs Ribovics (undefined) 🏆 by 
+	T/KO @ N/A\n➡️  Soldić (-220COTES+170) 🏆 null vs Williams (undefined) @ N/A
+	\n➡️  Gautier (-250COTES+190) vs Kopylov (undefined) 🏆 by T/KO @ N/A\n\nPre
+	lims:\n➡️  Rodriguez (-145COTES+115) 🏆 by T/KO vs Coria (undefined) @ N/A\n
+	➡️  Pinas (-550COTES+400) 🏆 by T/KO vs Pulyaev (undefined) @ N/A\n➡️  McGhee
+	 (-525COTES+390) 🏆 by T/KO vs Romero (undefined) @ N/A\n➡️  Wint (-600COTES
+	+450) 🏆 by T/KO vs Armand (undefined) @ N/A\n\nEarly Prelims:\n➡️  Walker (
+	-115COTES-105) 🏆 by T/KO vs Parkin (undefined) @ N/A\n➡️  Smith (-1500COTES
+	+750) 🏆 by T/KO vs Whitehead (undefined) @ N/A\n➡️  Dos Anjos (+210COTES-28
+	0) vs Hernandez (undefined) 🏆 by T/KO @ N/A\n➡️  Vettori (+115COTES-135) vs
+	 Naurdiev (undefined) 🏆 null @ N/A\n➡️  McGee (+180COTES-235) vs Nolan (und
+	efined) 🏆 by T/KO @ N/A\n\nhttps://www.ufc.com/event/ufc-332\n\nLast Updat
+	ed December 19\, 2026 at 08:29 AM PST
 LOCATION:Delta Center\, Salt Lake City\nUnited States
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DURATION:PT7H
 END:VEVENT
 BEGIN:VEVENT
-UID:hlJAkUMGEMBtEuv3Hg-o2
+UID:AuJB2NJM6vGHh1llR_2wn
+SUMMARY:UFC Fight Night: TBD vs. TBD
+DTSTAMP:20261219T162933Z
+DTSTART:20270307T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-06-2027\n\nLast
+	 Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Meta APEX\, Las Vegas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:EnkqcaAf-aDDMB9eAYDA9
+SUMMARY:UFC Fight Night: TBD vs. TBD
+DTSTAMP:20261219T162933Z
+DTSTART:20270228T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-27-2027\n\nL
+	ast Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Meta APEX\, Las Vegas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:CqUZtRxCG6OHhvl5g5xVK
+SUMMARY:UFC Fight Night: Pyfer vs. Nickal
+DTSTAMP:20261219T162933Z
+DTSTART:20270214T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-13-2027\n\nL
+	ast Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Rocket Arena\, Cleveland\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:zfSD-dPnLVeLjpwGSur46
+SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
+DTSTAMP:20261219T162933Z
+DTSTART:20270207T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-06-2027\n\nL
+	ast Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Afterpay Arena\, Sydney Olympic Park\nAustralia
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:osUVy1rhurjwwPkFuw5_b
+SUMMARY:UFC 337: Strickland vs. Imavov 2
+DTSTAMP:20261219T162933Z
+DTSTART:20270221T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-337\n\nLast Updated December 19\,
+	 2026 at 08:29 AM PST
+LOCATION:Kia Center\, Orlando\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:bsTUJG2GMffh23FGq96Jq
+SUMMARY:UFC Fight Night: Brady vs. Bonfim
+DTSTAMP:20261219T162933Z
+DTSTART:20270124T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-january-23-2027\n\nLa
+	st Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Meta APEX\, Las Vegas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:PgDnKKDgSfJ7hAtniHFgE
+SUMMARY:UFC 336: Van vs. Kape
+DTSTAMP:20261219T162933Z
+DTSTART:20270131T010000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-336\n\nLast Updated December 19\,
+	 2026 at 08:29 AM PST
+LOCATION:Scotiabank Arena\, Toronto\nCanada
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:o9blbOrgC61OEDZnEmZrk
+SUMMARY:UFC Fight Night: Rodriguez vs. Garcia
+DTSTAMP:20261219T162933Z
+DTSTART:20270116T220000Z
+DESCRIPTION:Main:\n➡️  (#8) Rodriguez (-130COTES+110) vs (#10) Garcia (undef
+	ined) @ N/A\n➡️  (#15) Rodriguez (-COTES-) vs Soldić (undefined) @ N/A\n➡️  
+	Njokuani (-COTES-) vs Bahamondes (undefined) @ N/A\n➡️  Neal (-COTES-) vs C
+	urtis (undefined) @ N/A\n➡️  Ferreira (-COTES-) vs Mederos (undefined) @ N/
+	A\n➡️  Zaynukov (-COTES-) vs Guaylupo (undefined) @ N/A\n\nPrelims:\n➡️  Asp
+	lund (-COTES-) vs Saricam (undefined) @ N/A\n➡️  Urbina (-COTES-) vs Valent
+	in (undefined) @ N/A\n➡️  Spann (-COTES-) vs Sutherland (undefined) @ N/A\n
+	➡️  Coria (-COTES-) vs Aljarouj (undefined) @ N/A\n➡️  Nzechukwu (-COTES-) v
+	s Ellison (undefined) @ N/A\n➡️  Hughes (-COTES-) vs Kowalkiewicz (undefine
+	d) @ N/A\n➡️  Garza (-COTES-) vs Kazama (undefined) @ N/A\n\nhttps://www.uf
+	c.com/event/ufc-fight-night-january-16-2027\n\nLast Updated December 19\, 
+	2026 at 08:29 AM PST
+LOCATION:American Airlines Center\, Dallas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:byabAd0083z7P6vw9xC2f
+SUMMARY:UFC Fight Night: Buckley vs. Malott
+DTSTAMP:20261219T162933Z
+DTSTART:20261017T210000Z
+DESCRIPTION:Main:\n➡️  (#10) Buckley (+110COTES-130) vs (#13) Malott (undefi
+	ned) 🏆 by T/KO @ N/A\n➡️  (#4) Blanchfield (-340COTES+270) vs (#6) Jasudavi
+	cius (undefined) 🏆 null @ N/A\n➡️  Nelson (+280COTES-360) vs Perez (undefin
+	ed) 🏆 by T/KO @ N/A\n➡️  Barriault (+165COTES-200) 🏆 by T/KO vs Daukaus (un
+	defined) @ N/A\n➡️  Jourdain (-160COTES+135) vs Cuamba (undefined) 🏆 null @
+	 N/A\n➡️  Nallo (+230COTES-) 🏆 by T/KO vs Landwehr (undefined) @ N/A\n\nPre
+	lims:\n➡️  Boser (+170COTES-205) 🏆 by T/KO vs Diniz (undefined) @ N/A\n➡️  L
+	eblanc (+500COTES-700) vs Galanti (undefined) 🏆 null @ N/A\n➡️  Mahjoub (+1
+	10COTES-130) vs Faglier (undefined) 🏆 by T/KO @ N/A\n➡️  Cerminara (-260COT
+	ES+195) 🏆 by T/KO vs Stiller (undefined) @ N/A\n➡️  Anheliger (+145COTES-17
+	5) vs Koslow (undefined) 🏆 null @ N/A\n➡️  (#15) Croden (-365COTES+265) vs 
+	Chandler (undefined) 🏆 null @ N/A\n➡️  Chovancek (-130COTES+102) vs You (un
+	defined) 🏆 null @ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-october
+	-17-2026\n\nLast Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Rogers Place\, Edmonton\nCanada
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:rS78LSwaddNQ5py45QHyz
+SUMMARY:UFC Fight Night: Moicano vs. Nolan
+DTSTAMP:20261219T162933Z
+DTSTART:20261031T210000Z
+DESCRIPTION:Main:\n➡️  (#12) Moicano (-125COTES+105) vs (#14) Nolan (undefin
+	ed) 🏆 by T/KO @ N/A\n➡️  Brown (+210COTES-260) vs Smith (undefined) 🏆 null 
+	@ N/A\n➡️  Osbourne (+100COTES-120) vs Durden (undefined) 🏆 null @ N/A\n➡️  
+	(#6) Santos (-310COTES-225) vs (#7) Santos (undefined) 🏆 null @ N/A\n➡️  Le
+	bosnoyani (-280COTES+230) 🏆 by TKO vs Hasanov (undefined) @ N/A\n\nPrelims
+	:\n➡️  Marshall (-205COTES+170) vs Hope (undefined) 🏆 null @ N/A\n➡️  Sezina
+	ndo (-180COTES+150) 🏆 by TKO vs Berggren (undefined) @ N/A\n➡️  Erosa (+130
+	COTES-155) 🏆 by T/KO vs Lee (undefined) @ N/A\n➡️  Reese (-400COTES+310) 🏆 
+	null vs Gall (undefined) @ N/A\n➡️  Klein (+265COTES-330) vs Kropschot (und
+	efined) 🏆 null @ N/A\n➡️  Alencar (+225COTES-275) vs Rodriguez (undefined) 
+	🏆 null @ N/A\n➡️  Szabová (-750COTES+525) 🏆 by T/KO vs Lisboa (undefined) @
+	 N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-october-31-2026\n\nLast 
+	Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Meta APEX\, Las Vegas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:2yCKRp7sUR7I2Z7cMzFG8
+SUMMARY:UFC Fight Night: Prochazka vs. Stirling
+DTSTAMP:20261219T162933Z
+DTSTART:20261121T150000Z
+DESCRIPTION:Main:\n➡️  (#2) Procházka (+180COTES-235) vs (#5) Stirling (unde
+	fined) 🏆 by T/KO @ N/A\n➡️  (#4) Sterling (+105COTES-125) vs (#9) Vallejos 
+	(undefined) 🏆 null @ N/A\n➡️  (#14) Hooker (-190COTES+160) 🏆 null vs Ortega
+	 (undefined) @ N/A\n➡️  (#5) Horiguchi (-210COTES+160) 🏆 null vs (#7) Almab
+	ayev (undefined) @ N/A\n➡️  (#12) Cannonier (+280COTES-355) vs (#13) Aliske
+	rov (undefined) 🏆 null @ N/A\n\nPrelims:\n➡️  Topuria (-340COTES+250) vs Lu
+	na (undefined) 🏆 null @ N/A\n➡️  Gaziev (-200COTES+155) vs Teixeira (undefi
+	ned) 🏆 null @ N/A\n➡️  (#9) Albazi (-105COTES-120) 🏆 null vs Costa (undefin
+	ed) @ N/A\n➡️  Matthews (-250COTES+205) vs Abdullayev (undefined) 🏆 null @ 
+	N/A\n➡️  Motta (+140COTES-180) vs Mar Fan (undefined) 🏆 null @ N/A\n➡️  Nurg
+	ozhay (-275COTES+205) 🏆 by T/KO vs Lorenz (undefined) @ N/A\n➡️  Yousaf (+1
+	22COTES-155) vs Mitchell (undefined) 🏆 by T/KO @ N/A\n\nhttps://www.ufc.co
+	m/event/ufc-fight-night-november-21-2026\n\nLast Updated December 19\, 202
+	6 at 08:29 AM PST
+LOCATION:ABHA Arena\, Doha\nQatar
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:x9xA6neoAQqZ9VyM1Bg22
+SUMMARY:UFC Fight Night: Adesanya vs. Kopylov
+DTSTAMP:20261219T162933Z
+DTSTART:20261205T150000Z
+DESCRIPTION:Main:\n➡️  (#9) Adesanya (-162COTES+136) vs (#14) Kopylov (undef
+	ined) 🏆 null @ N/A\n➡️  (#1) Machado Garry (-140COTES+120) 🏆 by T/KO vs (#1
+	2) Amosov (undefined) @ N/A\n➡️  Riley (-125COTES+100) 🏆 null vs Santos (un
+	defined) @ N/A\n➡️  Chokheli (+130COTES-155) 🏆 null vs Dulatov (undefined) 
+	@ N/A\n➡️  Santos (+255COTES-320) 🏆 by T/KO vs Abdullaev (undefined) @ N/A\
+	n➡️  Tuchalov (-180COTES+150) 🏆 null vs Cutelaba (undefined) @ N/A\n\nPreli
+	ms:\n➡️  Satybaldiev (-150COTES+125) 🏆 by T/KO vs Gnizditskiy (undefined) @
+	 N/A\n➡️  Hussein (-190COTES+160) 🏆 null vs Sosa (undefined) @ N/A\n➡️  Rębe
+	cki (-148COTES+124) vs Brener (undefined) 🏆 by T/KO @ N/A\n➡️  Rodrigues (-
+	105COTES-115) vs Duclos (undefined) 🏆 null @ N/A\n➡️  Silva (+115COTES-135)
+	 vs Filho (undefined) 🏆 null @ N/A\n➡️  Andrusca (-135COTES+115) 🏆 null vs 
+	Osmanli (undefined) @ N/A\n➡️  Tulio (-200COTES+165) vs Park (undefined) 🏆 
+	null @ N/A\n➡️  Daniyalbekov (-290COTES+235) 🏆 null vs Bryczek (undefined) 
+	@ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-december-05-2026\n\nLas
+	t Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:The Venue\, Riyadh\nSaudi Arabia
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:6bf1hZz9PNOSMcY20O4y5
+SUMMARY:Crypto.com UFC 331: Van vs. Pantoja 2
+DTSTAMP:20261219T162933Z
+DTSTART:20260919T213000Z
+DESCRIPTION:Main:\n➡️  (C) Van (-166COTES+140) 🏆 null vs (#1) Pantoja (undef
+	ined) @ N/A\n➡️  (#2) Tsarukyan (-305COTES+245) 🏆 by T/KO vs (#7) Ruffy (un
+	defined) @ N/A\n➡️  (#15) Pitbull (+210COTES-280) 🏆 by T/KO vs Choi (undefi
+	ned) @ N/A\n➡️  Steveson (-2000COTES+875) vs Sharaf (undefined) 🏆 by T/KO @
+	 N/A\n➡️  (#14) Menifield (+210COTES-260) 🏆 null vs Baraniewski (undefined)
+	 @ N/A\n\nPrelims:\n➡️  (#10) Vera (+160COTES-210) 🏆 by T/KO vs Jourdain (u
+	ndefined) @ N/A\n➡️  Tuivasa (+350COTES-500) vs Despaigne (undefined) 🏆 nul
+	l @ N/A\n➡️  Aswell Jr. (-COTES-) 🏆 null vs Yoo (undefined) @ N/A\n➡️  Gandr
+	a (-525COTES+390) 🏆 by T/KO vs Diaz (undefined) @ N/A\n\nEarly Prelims:\n➡️
+	  Shahbazyan (-COTES-) 🏆 null vs Ferreira (undefined) @ N/A\n➡️  (#12) O'Ne
+	ill (-235COTES+180) 🏆 null vs (#13) Moura (undefined) @ N/A\n➡️  Chikadze (
+	+320COTES-425) vs Brito (undefined) 🏆 by T/KO @ N/A\n\nhttps://www.ufc.com
+	/event/cryptocom-ufc-331\n\nLast Updated December 19\, 2026 at 08:29 AM PS
+	T
+LOCATION:Crypto.com Arena\, Los Angeles\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H30M
+END:VEVENT
+BEGIN:VEVENT
+UID:zFHjDweL3tggGbF0j-y8g
+SUMMARY:Polymarket UFC 334: Gane vs. Hokit
+DTSTAMP:20261219T162933Z
+DTSTART:20261114T220000Z
+DESCRIPTION:Main:\n➡️  (C) Gane (-200COTES+165) 🏆 null vs (#4) Hokit (undefi
+	ned) @ N/A\n➡️  (C) Harrison (-175COTES+145) 🏆 null vs Nunes (undefined) @ 
+	N/A\n➡️  (#5) Borralho (-160COTES+135) 🏆 null vs Belgaroui (undefined) @ N/
+	A\n➡️  (#11) Medić (-155COTES+130) vs (#15) Holland (undefined) @ N/A\n➡️  H
+	asan (-1100COTES+700) vs Gurule (undefined) 🏆 null @ N/A\n\nPrelims:\n➡️  T
+	hompson (-150COTES+125) 🏆 by T/KO vs Radtke (undefined) @ N/A\n➡️  Dober (+
+	155COTES-185) vs Duncan (undefined) 🏆 null @ N/A\n➡️  Miller (+170COTES-205
+	) vs McKinney (undefined) 🏆 by T/KO @ N/A\n➡️  Johnson (-175COTES+145) vs A
+	lmeida (undefined) 🏆 by T/KO @ N/A\n\nEarly Prelims:\n➡️  Gordon (+310COTES
+	-400) vs Costa (undefined) 🏆 null @ N/A\n➡️  (#10) Chiasson (+210COTES-260)
+	 vs (#11) Mesquita (undefined) 🏆 null @ N/A\n➡️  Alatengheili (+310COTES-40
+	0) vs Diaz (undefined) 🏆 null @ N/A\n➡️  Elder (-105COTES-115) 🏆 null vs Sa
+	nches (undefined) @ N/A\n\nhttps://www.ufc.com/event/ufc-334\n\nLast Updat
+	ed December 19\, 2026 at 08:29 AM PST
+LOCATION:Madison Square Garden\, New York\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT7H
+END:VEVENT
+BEGIN:VEVENT
+UID:rWIDCh9ytr_VXzE7MeSxU
+SUMMARY:UFC 335: Oliveira vs. Lopes
+DTSTAMP:20261219T162933Z
+DTSTART:20261212T220000Z
+DESCRIPTION:Main:\n➡️  (#3) Oliveira (-150COTES+125) vs Lopes (undefined) 🏆 
+	by T/KO @ N/A\n➡️  (#3) Pereira (+150COTES-180) 🏆 by T/KO vs Pavlovich (und
+	efined) @ N/A\n➡️  (#8) Moreno (-245COTES+195) 🏆 null vs (#14) Johnson (und
+	efined) @ N/A\n➡️  Green (-240COTES+195) vs Gordon (undefined) 🏆 null @ N/A
+	\n➡️  Pinas (-1300COTES+800) 🏆 by T/KO vs Ewert (undefined) @ N/A\n\nPrelim
+	s:\n➡️  Phillips (+220COTES-275) vs Ewing (undefined) 🏆 null @ N/A\n➡️   🙅🏻‍♂️ H
+	ooper (+160COTES-190) vs Padilla (undefined) @ N/A\n➡️  Gutierrez (+280COTE
+	S-360) vs Haddon (undefined) 🏆 null @ N/A\n➡️  Pasley (-340COTES+270) vs Ta
+	fa (undefined) 🏆 by T/KO @ N/A\n\nEarly Prelims:\n➡️  (#9) Cavalcanti (+135
+	COTES-160) vs (#11) Montague (undefined) 🏆 null @ N/A\n➡️  Wellmaker (-160C
+	OTES+135) vs Yannis (undefined) 🏆 null @ N/A\n➡️  (#14) Hill (+210COTES-260
+	) 🏆 null vs Dyer (undefined) @ N/A\n➡️  Conceição (-220COTES+180) 🏆 null vs
+	 Rojas (undefined) @ N/A\n\nhttps://www.ufc.com/event/ufc-335\n\nLast Upda
+	ted December 19\, 2026 at 08:29 AM PST
+LOCATION:T-Mobile Arena\, Las Vegas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT7H
+END:VEVENT
+BEGIN:VEVENT
+UID:vx3yQHaSvXCQ2QSwxZ9Om
+SUMMARY:UFC Fight Night: Cortes Acosta vs. Walker
+DTSTAMP:20261219T162933Z
+DTSTART:20261107T220000Z
+DESCRIPTION:Main:\n➡️  (#6) Cortes Acosta (-220COTES+180) vs Walker (undefin
+	ed) 🏆 by T/KO @ N/A\n➡️  (#2) Suarez (-210COTES+160) 🏆 null vs (#3) Jandiro
+	ba (undefined) @ N/A\n➡️  Grant (+250COTES-340) vs Smith (undefined) 🏆 by T
+	/KO @ N/A\n➡️  Elekana (+265COTES-330) vs Fernando (undefined) 🏆 null @ N/A
+	\n➡️  Cachoeira (+390COTES-520) vs Milošević (undefined) 🏆 by T/KO @ N/A\n➡️
+	  Raposo (+195COTES-260) 🏆 null vs Degli (undefined) @ N/A\n\nPrelims:\n➡️ 
+	 Nakamura (-380COTES+275) vs Schmid (undefined) 🏆 null @ N/A\n➡️  Lorenço (
+	+135COTES-170) vs Petersen (undefined) 🏆 by T/KO @ N/A\n➡️  (#11) Silva (-2
+	35COTES+180) 🏆 null vs (#15) Fernandes (undefined) @ N/A\n➡️  Delano (-120C
+	OTES-105) vs Magomedov (undefined) 🏆 null @ N/A\n➡️  Bashi (-650COTES+425) 
+	🏆 null vs Calderon (undefined) @ N/A\n➡️  Kondratavičius (-320COTES+235) vs
+	 Petroski (undefined) 🏆 by T/KO @ N/A\n➡️  Ko (-700COTES+500) 🏆 null vs Tur
+	man (undefined) @ N/A\n➡️  Parsons (+182COTES-240) vs Souza (undefined) 🏆 b
+	y T/KO @ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-november-07-2026
+	\n\nLast Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Meta APEX\, Las Vegas\nUnited States
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:3G9vP4D1T-Lfjg9T2Ta4s
+SUMMARY:UFC Fight Night: Hooker vs. Parnasse
+DTSTAMP:20261219T162933Z
+DTSTART:20260905T160000Z
+DESCRIPTION:Main:\n➡️  (#10) Hooker (+375COTES-500) vs Parnasse (undefined) 
+	🏆 by T/KO @ N/A\n➡️  Ziam (-160COTES+125) vs Sola (undefined) 🏆 by T/KO @ N
+	/A\n➡️  (#15) Venom Page (-210COTES+175) 🏆 null vs Ruziboev (undefined) @ N
+	/A\n➡️  Donchenko (-240COTES+182) 🏆 null vs Soriano (undefined) @ N/A\n➡️  C
+	ampbell (-390COTES+310) 🏆 null vs Peek (undefined) @ N/A\n➡️  Keita (-400CO
+	TES+290) 🏆 by T/KO vs Naimov (undefined) @ N/A\n\nPrelims:\n➡️  Charriere (
+	+155COTES-185) vs Lima (undefined) 🏆 null @ N/A\n➡️  Pinto (-365COTES+265) 
+	🏆 by T/KO vs Spann (undefined) @ N/A\n➡️  Sy (-250COTES+190) vs Bukauskas (
+	undefined) 🏆 by T/KO @ N/A\n➡️  Wood (-300COTES+225) vs Andrusca (undefined
+	) 🏆 null @ N/A\n➡️  Aljarouj (-130COTES+102) vs Sintes (undefined) 🏆 null @
+	 N/A\n➡️  (#13) Cornolle (+100COTES-125) 🏆 null vs Syguła (undefined) @ N/A
+	\n➡️  Duclos (-120COTES-105) 🏆 by T/KO vs Felipe Dias (undefined) @ N/A\n➡️ 
+	 Benouaich (-140COTES+110) 🏆 null vs Montenegro (undefined) @ N/A\n\nhttps
+	://www.ufc.com/event/ufc-fight-night-september-05-2026\n\nLast Updated Dec
+	ember 19\, 2026 at 08:29 AM PST
+LOCATION:Accor Arena\, Paris\nFrance
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:IFEzO8d4fDyHhdRzZ2WjW
 SUMMARY:UFC 333: Volkanovski vs. Evloev
-DTSTAMP:20261219T095119Z
+DTSTAMP:20261219T162933Z
 DTSTART:20261024T140000Z
-DESCRIPTION:Main:\n➡️  (C) Volkanovski (-112) 🏆 by T/KO vs (#1) Evloev (-112
-	) @ 145\n➡️  (C) Yan 🏆 by DEC vs (#1) Dvalishvili @ 135\n➡️  (#6) Kavanagh (
-	-112) 🏆 by T/KO vs (#10) Temirov (-108) @ 125\n➡️  (#2) Volkov (-130) 🏆 by 
-	DEC vs (#7) Kuniev (+110) @ 265\n➡️  (#11) Pico (-155) 🏆 by T/KO vs Keita (
-	+122) @ 145\n\nPrelims:\n➡️  (#7) Murzakanov (-200) vs (#8) Reyes (+165) 🏆 
-	by T/KO @ 205\n➡️  (#15) Krylov (+400) vs Rakhman Yakhyaev (-550) 🏆 by T/KO
-	 @ 205\n➡️  (#12) Magomedov (-120) 🏆 by SUB vs Rowston (-105) @ 185\n➡️  Daw
-	son (-115) 🏆 by DEC vs Aliev (-110) @ 155\n\nEarly Prelims:\n➡️  Thicknesse
-	 (+450) 🏆 by DEC vs Chopurov (-600) @ 135\n➡️  Vagaev (-155) 🏆 by DEC vs Ma
-	lkoun (+130) @ 185\n➡️  Oki (-112) vs Santos (-108) 🏆 by DEC @ 145\n➡️  Stee
-	le (-148) 🏆 by T/KO vs Gugnon (+124) @ 155\n➡️  Lucindo (-425) 🏆 by DEC vs 
-	Caliari (+325) @ 115\n\nhttps://www.ufc.com/event/ufc-333\n\nLast Updated 
-	December 19\, 2026 at 01:51 AM PST
+DESCRIPTION:Main:\n➡️  (C) Volkanovski (-112COTES-112) 🏆 by T/KO vs (#1) Evl
+	oev (undefined) @ N/A\n➡️  (C) Yan (-COTES-) 🏆 null vs (#1) Dvalishvili (un
+	defined) @ N/A\n➡️  (#6) Kavanagh (-112COTES-108) 🏆 by T/KO vs (#10) Temiro
+	v (undefined) @ N/A\n➡️  (#2) Volkov (-130COTES+110) 🏆 null vs (#7) Kuniev 
+	(undefined) @ N/A\n➡️  (#11) Pico (-155COTES+122) 🏆 by T/KO vs Keita (undef
+	ined) @ N/A\n\nPrelims:\n➡️  (#7) Murzakanov (-200COTES+165) vs (#8) Reyes 
+	(undefined) 🏆 by T/KO @ N/A\n➡️  (#15) Krylov (+400COTES-550) vs Rakhman Ya
+	khyaev (undefined) 🏆 by T/KO @ N/A\n➡️  (#12) Magomedov (-120COTES-105) 🏆 n
+	ull vs Rowston (undefined) @ N/A\n➡️  Dawson (-115COTES-110) 🏆 null vs Alie
+	v (undefined) @ N/A\n\nEarly Prelims:\n➡️  Thicknesse (+450COTES-600) 🏆 nul
+	l vs Chopurov (undefined) @ N/A\n➡️  Vagaev (-155COTES+130) 🏆 null vs Malko
+	un (undefined) @ N/A\n➡️  Oki (-112COTES-108) vs Santos (undefined) 🏆 null 
+	@ N/A\n➡️  Steele (-148COTES+124) 🏆 by T/KO vs Gugnon (undefined) @ N/A\n➡️ 
+	 Lucindo (-425COTES+325) 🏆 null vs Caliari (undefined) @ N/A\n\nhttps://ww
+	w.ufc.com/event/ufc-333\n\nLast Updated December 19\, 2026 at 08:29 AM PST
 LOCATION:Etihad Arena\, Yas Island/Yas West\nUnited Arab Emirates
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DURATION:PT7H
 END:VEVENT
 BEGIN:VEVENT
-UID:9SHNgMAJvQ8RDpr8hcK3P
-SUMMARY:UFC Fight Night: Cortes Acosta vs. Walker
-DTSTAMP:20261219T095119Z
-DTSTART:20261107T220000Z
-DESCRIPTION:Main:\n➡️  (#6) Cortes Acosta (-220) vs Walker (+180) 🏆 by T/KO 
-	@ 265\n➡️  (#2) Suarez (-210) 🏆 by DEC vs (#3) Jandiroba (+160) @ 115\n➡️  G
-	rant (+250) vs Smith (-340) 🏆 by T/KO @ 135\n➡️  Elekana (+265) vs Fernando
-	 (-330) 🏆 by DEC @ 205\n➡️  Cachoeira (+390) vs Milošević (-520) 🏆 by T/KO 
-	@ 135\n➡️  Raposo (+195) 🏆 by DEC vs Degli (-260) @ 125\n\nPrelims:\n➡️  Nak
-	amura (-380) vs Schmid (+275) 🏆 by DEC @ 145\n➡️  Lorenço (+135) vs Peterse
-	n (-170) 🏆 by T/KO @ 265\n➡️  (#11) Silva (-235) 🏆 by DEC vs (#15) Fernande
-	s (+180) @ 125\n➡️  Delano (-120) vs Magomedov (-105) 🏆 by DEC @ 145\n➡️  Ba
-	shi (-650) 🏆 by SUB vs Calderon (+425) @ 145\n➡️  Kondratavičius (-320) vs 
-	Petroski (+235) 🏆 by T/KO @ 185\n➡️  Ko (-700) 🏆 by DEC vs Turman (+500) @ 
-	170\n➡️  Parsons (+182) vs Souza (-240) 🏆 by T/KO @ 170\n\nhttps://www.ufc.
-	com/event/ufc-fight-night-november-07-2026\n\nLast Updated December 19\, 2
-	026 at 01:51 AM PST
+UID:cMYr5AblNEdSvUrscCtJM
+SUMMARY:Road To UFC: Maheshate vs. Flowers
+DTSTAMP:20261219T162933Z
+DTSTART:20260828T090000Z
+DESCRIPTION:Main:\n➡️  Maheshate (-COTES-) vs Flowers (undefined) @ N/A\n➡️  
+	Maimaitijiang (-COTES-) vs Vines (undefined) @ N/A\n\nhttps://www.ufc.com/
+	event/road-to-ufc-season-5-semifinals\n\nLast Updated December 19\, 2026 a
+	t 08:29 AM PST
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:N9YQZ6bGEd7saNpumo5KO
+SUMMARY:UFC Fight Night: TBD vs. TBD
+DTSTAMP:20261219T162933Z
+DTSTART:20270328T020000Z
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-27-2027\n\nLast
+	 Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:IG Arena\, Nagoya\nJapan
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:iSPOCcyPD6LkLoYBByE7A
+SUMMARY:UFC Fight Night: Nurmagomedov vs. Song
+DTSTAMP:20261219T162933Z
+DTSTART:20260829T070000Z
+DESCRIPTION:Main:\n➡️  (#3) Nurmagomedov (-600COTES+440) vs (#6) Yadong (und
+	efined) 🏆 by T/KO @ N/A\n➡️  (#4) Xiaonan (-150COTES+125) vs (#14) Gomes (u
+	ndefined) 🏆 by T/KO @ N/A\n➡️  Aoriqileng (+350COTES-500) vs Asakura (undef
+	ined) 🏆 by T/KO @ N/A\n➡️  (#11) Perez (+175COTES-210) vs Sumudaerji (undef
+	ined) 🏆 null @ N/A\n➡️  Ce (-180COTES+150) 🏆 by T/KO vs Rodrigues Jr. (unde
+	fined) @ N/A\n➡️  Hasan (-800COTES+550) 🏆 by T/KO vs Rojas (undefined) @ N/
+	A\n\nPrelims:\n➡️  Batbayar (+225COTES-275) vs Lima (undefined) 🏆 null @ N/
+	A\n➡️  Tsuruya (-800COTES+550) 🏆 null vs Borjas (undefined) @ N/A\n➡️  Jenki
+	ns (+125COTES-150) vs Woodson (undefined) 🏆 null @ N/A\n➡️  Long (-170COTES
+	+135) vs Nuzzi (undefined) 🏆 by T/KO @ N/A\n➡️  Lui (-370COTES+270) vs Sant
+	iago (undefined) 🏆 by T/KO @ N/A\n➡️  Jingnan (+182COTES-240) vs Polastri (
+	undefined) 🏆 by T/KO @ N/A\n➡️  Meng (-145COTES+115) vs Nelson (undefined) 
+	🏆 null @ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night-august-29-2026\n
+	\nLast Updated December 19\, 2026 at 08:29 AM PST
+LOCATION:Oriental Sports Center\, Pudong District\nChina
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT6H
+END:VEVENT
+BEGIN:VEVENT
+UID:gTL0MqEUgicDUfUU-fK6B
+SUMMARY:UFC Fight Night: Allen vs. Duncan
+DTSTAMP:20261219T162933Z
+DTSTART:20261010T210000Z
+DESCRIPTION:Main:\n➡️  (#4) Allen (-120COTES+100) 🏆 null vs (#10) Leroy Dunc
+	an (undefined) @ N/A\n➡️  Camilo (-200COTES+155) vs Herbert (undefined) 🏆 n
+	ull @ N/A\n➡️  (#8) Godinez (-245COTES+200) 🏆 null vs Souza (undefined) @ N
+	/A\n➡️  Fili (-155COTES+122) 🏆 by T/KO vs Kamaka III (undefined) @ N/A\n➡️  
+	Wellmaker (-205COTES+170) vs Tanzilovi (undefined) 🏆 by T/KO @ N/A\n\nPrel
+	ims:\n➡️  Walker (-310COTES+250) 🏆 by T/KO vs Meerschaert (undefined) @ N/A
+	\n➡️  Prado (-150COTES+125) 🏆 by T/KO vs Bonfim (undefined) @ N/A\n➡️  Price
+	 (+125COTES-150) 🏆 by T/KO vs Shahbazyan (undefined) @ N/A\n➡️  Franco (-39
+	0COTES+310) vs Ribeiro (undefined) 🏆 null @ N/A\n➡️  Frye Jr. (+280COTES-39
+	0) 🏆 by T/KO vs Harris (undefined) @ N/A\n➡️  (#15) Pereira (-135COTES+105)
+	 🏆 by T/KO vs Zhelezniakova (undefined) @ N/A\n➡️  Kareckaitė (+102COTES-13
+	0) vs Gatto (undefined) @ N/A\n\nhttps://www.ufc.com/event/ufc-fight-night
+	-october-10-2026\n\nLast Updated December 19\, 2026 at 08:29 AM PST
 LOCATION:Meta APEX\, Las Vegas\nUnited States
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
